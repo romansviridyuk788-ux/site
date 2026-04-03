@@ -1,0 +1,21 @@
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: #e6e6fa;
+  text-align: center;
+}
+
+h1 {
+  color: rgb(31, 107, 31);
+  text-transform: uppercase;
+}
+
+h2 {
+  color: rgb(31, 107, 31);
+}
+
+.about {
+  background-color: lightgrey;
+  padding: 20px;
+  width: 500px;
+  margin: 20px auto;
+}/*# sourceMappingURL=style.css.map */

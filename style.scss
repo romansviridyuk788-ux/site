@@ -1,0 +1,20 @@
+$bg-color:#e6e6fa;
+$sbrand-color:rgb(31, 107, 31);
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: $bg-color;
+    text-align: center;
+}
+h1{
+    color:$sbrand-color;
+    text-transform: uppercase;
+}
+h2{
+    color:$sbrand-color;
+}
+.about{
+    background-color: lightgrey;
+    padding: 20px;
+    width: 500px;
+    margin: 20px auto;
+}

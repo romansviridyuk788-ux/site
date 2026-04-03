@@ -1,0 +1,84 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: beige;
+    text-align: center;
+}
+.rpg-stats{
+    background: black;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.progress-bar{
+    background: grey;
+    height: 20px;
+    width: 100%;
+    border-radius: 5px;
+    overflow: hidden;
+}
+.fill{
+    height: 100%;
+}
+.creative{
+    width: 80%;
+    background: orange;
+}
+.fortune{
+    width: 30%;
+    background: red;
+}
+.logic{
+    width: 70%;
+    background: green;
+}
+.proccess{
+    width: 65%;
+    background: blue;
+}
+.tasks{
+    width: 45%;
+    background: violet;
+}
+@keyframes fillUp {
+  0% { 
+    width: 0%; 
+  }
+}
+.creative {
+  width: 80%;
+  background: orange;
+  animation: fillUp 1s ease-out;
+  animation-delay: 0.5s;
+  animation-fill-mode: backwards;
+}
+.fortune {
+  width: 30%;
+  background: red;
+  animation: fillUp 1s ease-out;
+  animation-delay: 0.5s;
+  animation-fill-mode: backwards;
+}
+.logic {
+  width: 70%;
+  background: green;
+animation: fillUp 1s ease-out;
+  animation-delay: 0.5s;
+  animation-fill-mode: backwards;
+}
+.proccess{
+  width: 65%;
+  background: blue;
+animation: fillUp 1s ease-out;
+  animation-delay: 0.5s;
+  animation-fill-mode: backwards;
+}
+.tasks {
+  width: 45%;
+  background: violet;
+animation: fillUp 1s ease-out;
+  animation-delay: 0.5s;
+  animation-fill-mode: backwards;
+}

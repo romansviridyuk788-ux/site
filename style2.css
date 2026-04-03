@@ -1,0 +1,16 @@
+.card{
+    border: 1px solid;
+    border-radius: 0.5rem;
+    padding: 5px;
+}
+.card.img{
+    width: 100%;
+    height:auto;
+}
+.wrapper{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:1rem;
+}
+
+    
